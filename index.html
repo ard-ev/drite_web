@@ -15,12 +15,14 @@
 </head>
 
 <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header class="navbar">
         <a class="brand logo-brand" href="#top" aria-label="Dritë Guide home">
             <img src="./img/logo1.png" alt="Dritë Guide logo" />
         </a>
 
-        <nav aria-label="Primary navigation">
+        <nav id="primary-nav" aria-label="Primary navigation">
             <a href="#about" data-i18n="navAbout">Rreth nesh</a>
             <a href="#why" data-i18n="navWhy">Pse Shqipëria</a>
             <a href="#business" data-i18n="navBusiness">Biznese</a>
@@ -28,10 +30,19 @@
         </nav>
 
         <div class="nav-actions">
-            <button class="lang-switch" type="button" aria-label="Switch language" data-lang-toggle>
-                <span data-lang-label>EN</span>
-            </button>
+            <select class="lang-switch" aria-label="Zgjidh gjuhën" data-lang-select>
+                <option value="sq">SQ</option>
+                <option value="en">EN</option>
+                <option value="de">DE</option>
+                <option value="es">ES</option>
+                <option value="fr">FR</option>
+                <option value="it">IT</option>
+            </select>
             <a class="nav-btn" href="contact.html" data-i18n="contactCta">Kontakt</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                data-menu-toggle data-i18n-aria-label="menuLabel" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
@@ -51,9 +62,27 @@
             </div>
 
             <div class="hero-mark reveal delay-1" aria-hidden="true">
-                <img src="./img/albo.jpg" alt="" />
+                <img src="./img/albo.jpg" alt="" data-parallax />
             </div>
+
+            <a class="scroll-hint" href="#about">
+                <span data-i18n="scrollHint">Lëviz poshtë</span>
+                <i aria-hidden="true"></i>
+            </a>
         </section>
+
+        <div class="ticker" aria-label="Destinations">
+            <div class="ticker-track">
+                <ul>
+                    <li>Tiranë</li><li>Berat</li><li>Gjirokastër</li><li>Ksamil</li><li>Shkodër</li><li>Theth</li>
+                    <li>Sarandë</li><li>Durrës</li><li>Vlorë</li><li>Himarë</li><li>Korçë</li><li>Butrint</li>
+                </ul>
+                <ul aria-hidden="true">
+                    <li>Tiranë</li><li>Berat</li><li>Gjirokastër</li><li>Ksamil</li><li>Shkodër</li><li>Theth</li>
+                    <li>Sarandë</li><li>Durrës</li><li>Vlorë</li><li>Himarë</li><li>Korçë</li><li>Butrint</li>
+                </ul>
+            </div>
+        </div>
 
         <section id="about" class="section split">
             <div class="section-heading reveal">
@@ -66,7 +95,7 @@
                     Ne ndërtojmë një guidë digjitale për njerëzit që duan të përjetojnë Shqipërinë me më
                     shumë besim: ku të hanë, ku të qëndrojnë, çfarë të vizitojnë dhe cilat biznese ia vlejnë.
                 </p>
-                <div class="stats">
+                <div class="stats" data-tilt-group>
                     <div>
                         <strong data-i18n="statOneTitle">Të zgjedhura</strong>
                         <span data-i18n="statOneBody">vende me kujdes</span>
@@ -84,19 +113,19 @@
         </section>
 
         <section class="section feature-band">
-            <article class="feature reveal">
+            <article data-spotlight class="feature reveal">
                 <span>01</span>
                 <h3 data-i18n="featureOneTitle">Guidë për turistët</h3>
                 <p data-i18n="featureOneBody">Rekomandime të shkurtra, të besueshme dhe të lehta për t'u përdorur gjatë udhëtimit.</p>
             </article>
 
-            <article class="feature reveal delay-1">
+            <article data-spotlight class="feature reveal delay-1">
                 <span>02</span>
                 <h3 data-i18n="featureTwoTitle">Dukshmëri për bizneset</h3>
                 <p data-i18n="featureTwoBody">Prezencë profesionale për restorante, hotele, bare, transport dhe përvoja lokale.</p>
             </article>
 
-            <article class="feature reveal delay-2">
+            <article data-spotlight class="feature reveal delay-2">
                 <span>03</span>
                 <h3 data-i18n="featureThreeTitle">Identitet shqiptar</h3>
                 <p data-i18n="featureThreeBody">Një platformë që e prezanton vendin me shije moderne dhe respekt për kulturën lokale.</p>
@@ -145,15 +174,15 @@
             </div>
 
             <div class="benefit-grid">
-                <div class="benefit reveal">
+                <div data-tilt class="benefit reveal">
                     <h3 data-i18n="benefitOneTitle">Më shumë dukshmëri</h3>
                     <p data-i18n="benefitOneBody">Shfaq biznesin te udhëtarët që po kërkojnë rekomandime reale.</p>
                 </div>
-                <div class="benefit reveal delay-1">
+                <div data-tilt class="benefit reveal delay-1">
                     <h3 data-i18n="benefitTwoTitle">Prezencë e pastër</h3>
                     <p data-i18n="benefitTwoBody">Një faqe e kuruar me informacion të qartë, pamje moderne dhe kontakt të lehtë.</p>
                 </div>
-                <div class="benefit reveal delay-2">
+                <div data-tilt class="benefit reveal delay-2">
                     <h3 data-i18n="benefitThreeTitle">Besim më i madh</h3>
                     <p data-i18n="benefitThreeBody">Rekomandimet e zgjedhura ndihmojnë turistët të vendosin më shpejt.</p>
                 </div>
@@ -161,11 +190,15 @@
         </section>
     </main>
 
+    <button class="back-to-top" type="button" data-back-to-top data-i18n-aria-label="backToTop" aria-label="Back to top">↑</button>
+
     <footer>
         <span data-i18n="footerBrand">© 2026 Dritë Guide</span>
         <span data-i18n="footerLine">Ndiq dritën tënde.</span>
     </footer>
+    <script src="i18n.js" defer></script>
     <script src="index.js" defer></script>
+    <script src="site.js" defer></script>
 </body>
 
 </html>

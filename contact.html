@@ -8,29 +8,40 @@
     <meta name="description" content="Kontakto Dritë Guide për bashkëpunime, biznese lokale dhe pyetje të përgjithshme." />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta http-equiv="Content-Security-Policy"
-        content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; upgrade-insecure-requests" />
+        content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self' https://api.web3forms.com; upgrade-insecure-requests" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="icon" type="img/png" href="./img/logo1.png">
 </head>
 
 <body class="contact-page">
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header class="navbar">
         <a class="brand logo-brand" href="index.html" aria-label="Dritë Guide home">
             <img src="./img/logo1.png" alt="Dritë Guide logo" />
         </a>
 
-        <nav aria-label="Primary navigation">
+        <nav id="primary-nav" aria-label="Primary navigation">
             <a href="index.html#about" data-i18n="navAbout">Rreth nesh</a>
             <a href="index.html#why" data-i18n="navWhy">Pse Shqipëria</a>
             <a href="index.html#business" data-i18n="navBusiness">Biznese</a>
-            <a href="index.html#contact" data-i18n="navContact">Kontakt</a>
+            <a href="contact.html" class="is-active" data-i18n="navContact">Kontakt</a>
         </nav>
 
         <div class="nav-actions">
-            <button class="lang-switch" type="button" aria-label="Switch language" data-lang-toggle>
-                <span data-lang-label>EN</span>
-            </button>
+            <select class="lang-switch" aria-label="Zgjidh gjuhën" data-lang-select>
+                <option value="sq">SQ</option>
+                <option value="en">EN</option>
+                <option value="de">DE</option>
+                <option value="es">ES</option>
+                <option value="fr">FR</option>
+                <option value="it">IT</option>
+            </select>
             <a class="nav-btn" href="index.html" data-i18n="backButton">Kthehu</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+                data-menu-toggle data-i18n-aria-label="menuLabel" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
@@ -42,6 +53,7 @@
                 <p class="lead" data-i18n="pageLead">
                     Nëse ke një biznes në Shqipëri dhe dëshiron të flasësh me Dritë Guide, na kontakto me të dhënat më poshtë.
                 </p>
+                <a class="btn primary contact-jump" href="#contact-form" data-i18n="formJump">Shkruaj një mesazh</a>
             </div>
 
             <div class="contact-details reveal delay-1" aria-label="Dritë Guide contact details">
@@ -49,7 +61,7 @@
                     <span data-i18n="emailLabel">Email</span>
                     <strong>info@driteguide.com</strong>
                 </a>
-                <a class="contact-method" href="tel:+355691234567">
+                <a class="contact-method" href="tel:+41787279230">
                     <span data-i18n="phoneLabel">Telefon</span>
                     <strong>+41 78 727 92 30</strong>
                 </a>
@@ -63,13 +75,88 @@
                 </a>
             </div>
         </section>
+
+        <section id="contact-form" class="section form-section">
+            <div class="section-heading reveal">
+                <p class="eyebrow" data-i18n="formEyebrow">Formulari i kontaktit</p>
+                <h2 data-i18n="formTitle">Na shkruaj.</h2>
+                <p class="form-intro" data-i18n="formIntro">Plotëso formularin dhe mesazhi yt do të na arrijë direkt në info@driteguide.com.</p>
+            </div>
+
+            <form class="contact-form reveal delay-1" data-contact-form novalidate>
+                <div class="form-row">
+                    <div class="field">
+                        <label for="cf-name"><span data-i18n="fieldName">Emri</span> *</label>
+                        <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required
+                            data-i18n-placeholder="fieldNamePlaceholder" />
+                        <p class="field-error" data-error-for="name"></p>
+                    </div>
+                    <div class="field">
+                        <label for="cf-email"><span data-i18n="fieldEmail">Email</span> *</label>
+                        <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="150" required
+                            data-i18n-placeholder="fieldEmailPlaceholder" />
+                        <p class="field-error" data-error-for="email"></p>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="field">
+                        <label for="cf-company" data-i18n="fieldCompany">Biznesi (opsionale)</label>
+                        <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="120"
+                            data-i18n-placeholder="fieldCompanyPlaceholder" />
+                    </div>
+                    <div class="field">
+                        <label for="cf-phone" data-i18n="fieldPhone">Telefon (opsionale)</label>
+                        <input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="40"
+                            data-i18n-placeholder="fieldPhonePlaceholder" />
+                    </div>
+                </div>
+
+                <fieldset class="field topic-field">
+                    <legend data-i18n="fieldTopic">Tema</legend>
+                    <div class="topic-chips">
+                        <label class="chip"><input type="radio" name="topic" value="listing" checked /><span data-i18n="topicListing">Listim biznesi</span></label>
+                        <label class="chip"><input type="radio" name="topic" value="partnership" /><span data-i18n="topicPartnership">Bashkëpunim</span></label>
+                        <label class="chip"><input type="radio" name="topic" value="question" /><span data-i18n="topicQuestion">Pyetje e përgjithshme</span></label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="cf-message"><span data-i18n="fieldMessage">Mesazhi</span> *</label>
+                    <textarea id="cf-message" name="message" rows="6" maxlength="2000" required
+                        data-i18n-placeholder="fieldMessagePlaceholder"></textarea>
+                    <div class="field-meta">
+                        <p class="field-error" data-error-for="message"></p>
+                        <span class="char-count" data-char-count>0 / 2000</span>
+                    </div>
+                </div>
+
+                <div class="honeypot" aria-hidden="true">
+                    <label for="cf-website">Website</label>
+                    <input id="cf-website" name="botcheck" type="text" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <p class="form-privacy" data-i18n="formPrivacy">Të dhënat përdoren vetëm për t'iu përgjigjur mesazhit tënd.</p>
+
+                <button class="btn primary form-submit" type="submit" data-form-submit>
+                    <span class="spinner" aria-hidden="true"></span>
+                    <span data-i18n="formSubmit">Dërgo mesazhin</span>
+                </button>
+
+                <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+            </form>
+        </section>
     </main>
+
+    <button class="back-to-top" type="button" data-back-to-top data-i18n-aria-label="backToTop" aria-label="Back to top">↑</button>
 
     <footer>
         <span data-i18n="footerBrand">© 2026 Dritë Guide</span>
         <span data-i18n="footerLine">Ndiq dritën tënde.</span>
     </footer>
+    <script src="i18n.js" defer></script>
     <script src="contact.js" defer></script>
+    <script src="site.js" defer></script>
 </body>
 
 </html>
