@@ -249,6 +249,21 @@ h2 {
     margin-top: 34px;
 }
 
+.app-availability {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 14px;
+}
+
+.travel-guide-copy .section-heading {
+    margin-bottom: 30px;
+}
+
+.travel-guide-copy .section-body p + p {
+    margin-top: 18px;
+}
+
 .hero .btn {
     border-color: rgba(255, 255, 255, 0.78);
     color: var(--white);
