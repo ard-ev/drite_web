@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /password-change.html
+
+Sitemap: https://driteguide.com/sitemap.xml

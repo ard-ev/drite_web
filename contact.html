@@ -5,26 +5,85 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kontakt | Dritë Guide</title>
-    <meta name="description" content="Kontakto Dritë Guide për bashkëpunime, biznese lokale dhe pyetje të përgjithshme." />
+    <meta name="description" content="Kontakto Dritë Guide për listimin e biznesit tënd, bashkëpunime dhe pyetje të përgjithshme. Email, telefon, Instagram ose formular kontakti." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://driteguide.com/contact.html" />
+    <meta name="theme-color" content="#df171b" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self' https://api.web3forms.com; upgrade-insecure-requests" />
-    <link rel="stylesheet" href="styles.css?v=20261206b" />
-    <link rel="icon" type="img/png" href="./img/logo1.png">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dritë Guide" />
+    <meta property="og:title" content="Kontakt | Dritë Guide" />
+    <meta property="og:description" content="Ke një biznes turistik në Shqipëri? Na kontakto për t'u listuar në Dritë Guide." />
+    <meta property="og:url" content="https://driteguide.com/contact.html" />
+    <meta property="og:image" content="https://driteguide.com/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bregdeti i Shqipërisë – Dritë Guide" />
+    <meta property="og:locale" content="sq_AL" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contact | Dritë Guide" />
+    <meta name="twitter:description" content="Own a tourism business in Albania? Contact Dritë Guide to get listed." />
+    <meta name="twitter:image" content="https://driteguide.com/img/og-image.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
+    <link rel="stylesheet" href="styles.css?v=20261207" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./img/favicon-48.png" />
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ContactPage",
+                "@id": "https://driteguide.com/contact.html#webpage",
+                "url": "https://driteguide.com/contact.html",
+                "name": "Kontakt | Dritë Guide",
+                "inLanguage": "sq",
+                "isPartOf": { "@id": "https://driteguide.com/#website" },
+                "about": { "@id": "https://driteguide.com/#organization" }
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://driteguide.com/#organization",
+                "name": "Dritë Guide",
+                "url": "https://driteguide.com/",
+                "logo": "https://driteguide.com/img/logo-512.png",
+                "email": "info@driteguide.com",
+                "telephone": "+41787279230",
+                "sameAs": ["https://www.instagram.com/driteguide"]
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Dritë Guide", "item": "https://driteguide.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "Kontakt", "item": "https://driteguide.com/contact.html" }
+                ]
+            }
+        ]
+    }
+    </script>
 </head>
 
 <body class="contact-page">
     <div class="scroll-progress" aria-hidden="true"></div>
 
     <header class="navbar">
-        <a class="brand logo-brand" href="index.html" aria-label="Dritë Guide home">
-            <img src="./img/logo1.png" alt="Dritë Guide logo" />
+        <a class="brand logo-brand" href="./" aria-label="Dritë Guide home">
+            <img src="./img/logo-240.png" alt="Dritë Guide logo" width="240" height="240" />
         </a>
 
         <nav id="primary-nav" aria-label="Primary navigation">
-            <a href="index.html#about" data-i18n="navAbout">Rreth nesh</a>
-            <a href="index.html#why" data-i18n="navWhy">Pse Shqipëria</a>
-            <a href="index.html#business" data-i18n="navBusiness">Biznese</a>
+            <a href="./#about" data-i18n="navAbout">Rreth nesh</a>
+            <a href="./#why" data-i18n="navWhy">Pse Shqipëria</a>
+            <a href="./#business" data-i18n="navBusiness">Biznese</a>
             <a href="contact.html" class="is-active" data-i18n="navContact">Kontakt</a>
         </nav>
 
@@ -37,7 +96,7 @@
                 <option value="fr">FR</option>
                 <option value="it">IT</option>
             </select>
-            <a class="nav-btn" href="index.html" data-i18n="backButton">Kthehu</a>
+            <a class="nav-btn" href="./" data-i18n="backButton">Kthehu</a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
                 data-menu-toggle data-i18n-aria-label="menuLabel" aria-label="Menu">
                 <span></span><span></span><span></span>
@@ -65,11 +124,11 @@
                     <span data-i18n="phoneLabel">Telefon</span>
                     <strong>+41 78 727 92 30</strong>
                 </a>
-                <a class="contact-method" href="https://www.driteguide.com">
+                <a class="contact-method" href="https://driteguide.com/">
                     <span data-i18n="websiteLabel">Website</span>
                     <strong>www.driteguide.com</strong>
                 </a>
-                <a class="contact-method" href="https://www.instagram.com/driteguide">
+                <a class="contact-method" href="https://www.instagram.com/driteguide" rel="noopener me">
                     <span data-i18n="instagramLabel">Instagram</span>
                     <strong>@driteguide</strong>
                 </a>
@@ -154,9 +213,9 @@
         <span data-i18n="footerBrand">© 2026 Dritë Guide</span>
         <span data-i18n="footerLine">Ndiq dritën tënde.</span>
     </footer>
-    <script src="i18n.js?v=20261206b" defer></script>
-    <script src="contact.js?v=20261206b" defer></script>
-    <script src="site.js?v=20261206b" defer></script>
+    <script src="i18n.js?v=20261207" defer></script>
+    <script src="contact.js?v=20261207" defer></script>
+    <script src="site.js?v=20261207" defer></script>
 </body>
 
 </html>

@@ -6,7 +6,7 @@ const WEB3FORMS_ACCESS_KEY = "422f6324-179a-419a-bfee-16069e3ff5de";
 const translations = {
     sq: {
         docTitle: "Kontakt | Dritë Guide",
-        docDescription: "Kontakto Dritë Guide për bashkëpunime, biznese lokale dhe pyetje të përgjithshme.",
+        docDescription: "Kontakto Dritë Guide për listimin e biznesit tënd, bashkëpunime dhe pyetje të përgjithshme. Email, telefon, Instagram ose formular kontakti.",
         languageLabel: "Zgjidh gjuhën",
         menuLabel: "Menyja",
         backToTop: "Kthehu lart",
@@ -53,7 +53,7 @@ const translations = {
     },
     en: {
         docTitle: "Contact | Dritë Guide",
-        docDescription: "Contact Dritë Guide about partnerships, local businesses, and general questions.",
+        docDescription: "Contact Dritë Guide to list your business, discuss partnerships or ask general questions – by email, phone, Instagram or the contact form.",
         languageLabel: "Choose language",
         menuLabel: "Menu",
         backToTop: "Back to top",

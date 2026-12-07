@@ -4,14 +4,80 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dritë Guide | Travel Guide Albania</title>
+    <title>Dritë Guide | Guida turistike e Shqipërisë</title>
     <meta name="description"
-        content="Dritë Guide lidh turistët me vende autentike, biznese lokale dhe përvoja të zgjedhura në Shqipëri." />
+        content="Dritë Guide lidh turistët me restorante, hotele, biznese lokale dhe përvoja autentike në Shqipëri – nga Tirana dhe Berati deri në Ksamil dhe Theth." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://driteguide.com/" />
+    <meta name="theme-color" content="#df171b" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; upgrade-insecure-requests" />
-    <link rel="stylesheet" href="styles.css?v=20261206b" />
-    <link rel="icon" type="img/png" href="./img/logo1.png">
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dritë Guide" />
+    <meta property="og:title" content="Dritë Guide | Guida turistike e Shqipërisë" />
+    <meta property="og:description" content="Restorante, hotele, biznese lokale dhe përvoja autentike në Shqipëri – të zgjedhura me kujdes." />
+    <meta property="og:url" content="https://driteguide.com/" />
+    <meta property="og:image" content="https://driteguide.com/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Bregdeti i Shqipërisë – Dritë Guide" />
+    <meta property="og:locale" content="sq_AL" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:locale:alternate" content="it_IT" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dritë Guide | Travel Guide Albania" />
+    <meta name="twitter:description" content="Curated restaurants, hotels, local businesses and authentic experiences in Albania." />
+    <meta name="twitter:image" content="https://driteguide.com/img/og-image.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
+    <link rel="preload" as="image" type="image/webp" href="./img/albo-hero-1600.webp"
+        imagesrcset="./img/albo-hero-960.webp 960w, ./img/albo-hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css?v=20261207" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./img/favicon-48.png" />
+    <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://driteguide.com/#organization",
+                "name": "Dritë Guide",
+                "url": "https://driteguide.com/",
+                "logo": "https://driteguide.com/img/logo-512.png",
+                "email": "info@driteguide.com",
+                "telephone": "+41787279230",
+                "sameAs": ["https://www.instagram.com/driteguide"],
+                "areaServed": { "@type": "Country", "name": "Albania" },
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "contactType": "customer support",
+                    "email": "info@driteguide.com",
+                    "telephone": "+41787279230",
+                    "availableLanguage": ["sq", "en", "de", "es", "fr", "it"]
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://driteguide.com/#website",
+                "name": "Dritë Guide",
+                "url": "https://driteguide.com/",
+                "inLanguage": "sq",
+                "publisher": { "@id": "https://driteguide.com/#organization" }
+            }
+        ]
+    }
+    </script>
 </head>
 
 <body>
@@ -19,7 +85,7 @@
 
     <header class="navbar">
         <a class="brand logo-brand" href="#top" aria-label="Dritë Guide home">
-            <img src="./img/logo1.png" alt="Dritë Guide logo" />
+            <img src="./img/logo-240.png" alt="Dritë Guide logo" width="240" height="240" />
         </a>
 
         <nav id="primary-nav" aria-label="Primary navigation">
@@ -62,7 +128,11 @@
             </div>
 
             <div class="hero-mark reveal delay-1" aria-hidden="true">
-                <img src="./img/albo.jpg" alt="" data-parallax />
+                <picture>
+                    <source type="image/webp" srcset="./img/albo-hero-960.webp 960w, ./img/albo-hero-1600.webp 1600w"
+                        sizes="100vw" />
+                    <img src="./img/albo-hero-1600.jpg" alt="" width="1600" height="900" fetchpriority="high" data-parallax />
+                </picture>
             </div>
 
             <a class="scroll-hint" href="#about">
@@ -196,9 +266,9 @@
         <span data-i18n="footerBrand">© 2026 Dritë Guide</span>
         <span data-i18n="footerLine">Ndiq dritën tënde.</span>
     </footer>
-    <script src="i18n.js?v=20261206b" defer></script>
-    <script src="index.js?v=20261206b" defer></script>
-    <script src="site.js?v=20261206b" defer></script>
+    <script src="i18n.js?v=20261207" defer></script>
+    <script src="index.js?v=20261207" defer></script>
+    <script src="site.js?v=20261207" defer></script>
 </body>
 
 </html>
