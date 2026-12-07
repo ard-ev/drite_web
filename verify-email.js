@@ -1,5 +1,8 @@
 const params = new URLSearchParams(window.location.search);
-const hasError = params.has("error") || params.has("error_description");
+const fragmentParams = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+const hasError = [params, fragmentParams].some((values) =>
+    values.has("error") || values.has("error_description") || values.has("error_code")
+);
 
 if (hasError) {
     document.body.classList.add("verify-error");
