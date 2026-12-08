@@ -1,5 +1,5 @@
 const SUPPORTED_LANGUAGES = ["sq", "en", "de", "es", "fr", "it"];
-const DEFAULT_LANGUAGE = "sq";
+const DEFAULT_LANGUAGE = "en";
 const LANGUAGE_STORAGE_KEY = "drite-language";
 const TRANSLATED_ATTRIBUTES = ["placeholder", "aria-label", "title"];
 

@@ -109,7 +109,7 @@ const translations = {
         photoBy: "Photo:",
 
         navDestinations: "Destinations",
-        heroKicker: "A considered guide to Albania",
+        heroKicker: "Your guide to Albania",
         heroCaption: "The Albanian Riviera",
         destinationsEyebrow: "Discover Albania",
         destinationsTitle: "Places that stay with you.",
