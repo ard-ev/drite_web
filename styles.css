@@ -1507,6 +1507,21 @@ a.contact-method:hover strong {
     width: 100%;
 }
 
+.contact-page .logo-brand {
+    background: transparent;
+    border-radius: 12px;
+    height: 54px;
+    width: 54px;
+}
+
+.contact-page .logo-brand img {
+    border-radius: inherit;
+    height: 100%;
+    object-fit: cover;
+    transform: none;
+    width: 100%;
+}
+
 .home-page nav a {
     color: #45433f;
     font-size: 11px;
