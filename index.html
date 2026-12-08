@@ -40,8 +40,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" />
     <link rel="preload" as="image" type="image/webp" href="./img/albo-hero-1600.webp"
-        imagesrcset="./img/albo-hero-960.webp 960w, ./img/albo-hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high" />
-    <link rel="stylesheet" href="styles.css?v=20261207" />
+        imagesrcset="./img/albo-hero-960.webp 960w, ./img/albo-hero-1600.webp 1600w" imagesizes="(max-width: 720px) 100vw, 52vw" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css?v=20261208f" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="48x48" href="./img/favicon-48.png" />
     <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
@@ -54,7 +54,7 @@
             {
                 "@type": "Organization",
                 "@id": "https://driteguide.com/#organization",
-                "name": "Dritë Guide",
+                "name": "Dritë« Guide",
                 "url": "https://driteguide.com/",
                 "logo": "https://driteguide.com/img/logo-512.png",
                 "email": "info@driteguide.com",
@@ -82,7 +82,7 @@
     </script>
 </head>
 
-<body>
+<body class="home-page">
     <div class="scroll-progress" aria-hidden="true"></div>
 
     <header class="navbar">
@@ -91,6 +91,7 @@
         </a>
 
         <nav id="primary-nav" aria-label="Primary navigation">
+            <a href="#destinations" data-i18n="navDestinations">Destinations</a>
             <a href="#about" data-i18n="navAbout">Rreth nesh</a>
             <a href="#why" data-i18n="navWhy">Pse Shqipëria</a>
             <a href="#business" data-i18n="navBusiness">Biznese</a>
@@ -117,31 +118,19 @@
     <main id="top">
         <section class="hero">
             <div class="hero-copy reveal">
-                <h1 data-i18n="heroTitle">Dritë Guide: guida turistike e Shqipërisë.</h1>
-                <p class="lead" data-i18n="heroLead">
-                    Dritë Guide ndihmon udhëtarët të gjejnë restorante, hotele, vende lokale dhe përvoja
-                    autentike pa zhurmë, pa konfuzion, vetëm rekomandime të zgjedhura me kujdes.
-                </p>
-
+                <p class="hero-kicker"><span></span><span data-i18n="heroKicker">A considered guide to Albania</span></p>
+                <h1 data-i18n="heroTitle">Drit&#xeb; Guide: your travel guide to Albania.</h1>
+                <p class="lead" data-i18n="heroLead">Drit&#xeb; Guide helps travelers find restaurants, hotels, local places, and authentic experiences without noise or confusion, only carefully selected recommendations.</p>
                 <div class="hero-actions">
-                    <a class="btn primary" href="https://apps.apple.com/app/drit%C3%AB-guide/id6780266567" target="_blank" rel="noopener noreferrer" data-i18n="downloadApp">Shkarko në App Store</a>
-                    <a class="btn ghost" href="contact.html" data-i18n="heroSecondary">Kontakto</a>
+                    <a class="btn primary" href="https://apps.apple.com/app/drit%C3%AB-guide/id6780266567" target="_blank" rel="noopener noreferrer" data-i18n="downloadApp">Download on the App Store</a>
+                    <a class="btn ghost" href="contact.html" data-i18n="heroSecondary">Contact us</a>
                 </div>
-                <p class="app-availability" data-i18n="androidSoon">Aplikacioni për Android vjen së shpejti.</p>
+                <p class="app-availability" data-i18n="androidSoon">The Android app is coming soon.</p>
             </div>
-
-            <div class="hero-mark reveal delay-1" aria-hidden="true">
-                <picture>
-                    <source type="image/webp" srcset="./img/albo-hero-960.webp 960w, ./img/albo-hero-1600.webp 1600w"
-                        sizes="100vw" />
-                    <img src="./img/albo-hero-1600.jpg" alt="Peizazh i bregdetit shqiptar" width="1600" height="900" fetchpriority="high" data-parallax />
-                </picture>
-            </div>
-
-            <a class="scroll-hint" href="#about">
-                <span data-i18n="scrollHint">Lëviz poshtë</span>
-                <i aria-hidden="true"></i>
-            </a>
+            <figure class="hero-visual reveal delay-1">
+                <picture><source type="image/webp" srcset="./img/albo-hero-960.webp 960w, ./img/albo-hero-1600.webp 1600w" sizes="(max-width: 720px) 100vw, 52vw" /><img src="./img/albo-hero-1600.jpg" alt="Albanian coastline" width="1600" height="900" fetchpriority="high" /></picture>
+                <figcaption data-i18n="heroCaption">The Albanian Riviera</figcaption>
+            </figure>
         </section>
 
         <div class="ticker" aria-label="Destinations">
@@ -156,6 +145,28 @@
                 </ul>
             </div>
         </div>
+
+        <section id="destinations" class="section destinations">
+            <div class="destinations-heading reveal">
+                <div><p class="eyebrow" data-i18n="destinationsEyebrow">Discover Albania</p><h2 data-i18n="destinationsTitle">Places that stay with you.</h2></div>
+                <p data-i18n="destinationsLead">From Ionian blue to stone lanes and the peaks of the Albanian Alps.</p>
+            </div>
+            <div class="destination-grid">
+                <article class="destination-card reveal">
+                    <div class="destination-image"><img src="./img/mirror-beach.webp" srcset="./img/mirror-beach-480.webp 480w, ./img/mirror-beach.webp 960w" sizes="(max-width: 720px) 78vw, (max-width: 980px) 46vw, 31vw" alt="Mirror Beach on the Albanian Riviera" width="960" height="640" loading="lazy" decoding="async" /><span class="destination-number">01</span></div>
+                    <div class="destination-caption"><div><p data-i18n="destinationCoast">Riviera &#8226; South</p><h3>Mirror Beach</h3></div><span class="destination-arrow" aria-hidden="true">&#8599;</span></div>
+                </article>
+                <article class="destination-card reveal delay-1">
+                    <div class="destination-image"><img src="./img/gjallica-mountain.webp" srcset="./img/gjallica-mountain-480.webp 480w, ./img/gjallica-mountain.webp 960w" sizes="(max-width: 720px) 78vw, (max-width: 980px) 46vw, 31vw" alt="Gjallica Mountain reflected in a lake" width="960" height="710" loading="lazy" decoding="async" /><span class="destination-number">02</span></div>
+                    <div class="destination-caption"><div><p data-i18n="destinationHeritage">Heritage &#8226; South</p><h3>Gjallica Mountain</h3></div><span class="destination-arrow" aria-hidden="true">&#8599;</span></div>
+                </article>
+                <article class="destination-card reveal delay-2">
+                    <div class="destination-image"><img src="./img/dhermi-beach.webp" srcset="./img/dhermi-beach-480.webp 480w, ./img/dhermi-beach.webp 900w" sizes="(max-width: 720px) 78vw, (max-width: 980px) 46vw, 31vw" alt="Beach and parasols at Dh&#xeb;rmi" width="900" height="1200" loading="lazy" decoding="async" /><span class="destination-number">03</span></div>
+                    <div class="destination-caption"><div><p data-i18n="destinationAlps">The Alps &#8226; North</p><h3>Dh&#xeb;rmi Beach</h3></div><span class="destination-arrow" aria-hidden="true">&#8599;</span></div>
+                </article>
+            </div>
+            <p class="destination-scroll-hint" data-i18n="destinationScrollHint">Swipe to explore destinations</p>
+        </section>
 
         <section id="about" class="section split">
             <div class="section-heading reveal">
@@ -216,16 +227,30 @@
             </p>
         </section>
 
+        <section class="section app-promo" id="app">
+            <div class="app-promo-heading reveal">
+                <div class="app-promo-title"><p class="eyebrow" data-i18n="appEyebrow">Albania, in your pocket</p><h2 data-i18n="appTitle">Find your next favourite place.</h2></div>
+                <div class="app-promo-copy"><p data-i18n="appBody">A thoughtfully curated guide to restaurants, stays and local experiences, wherever the journey takes you.</p><a class="btn primary" href="https://apps.apple.com/app/drit%C3%AB-guide/id6780266567" target="_blank" rel="noopener noreferrer" data-i18n="downloadApp">Download on the App Store</a><p class="app-availability" data-i18n="androidSoon">The Android app is coming soon.</p></div>
+            </div>
+            <div class="app-screen-rail" role="group" data-i18n-aria-label="appScreensLabel" aria-label="Drit&#xeb; Guide app screens">
+                <figure class="app-screen reveal"><img src="./img/app-home-540.webp" srcset="./img/app-home-540.webp 540w, ./img/app-home-1080.webp 1080w" sizes="(max-width: 720px) 67vw, (max-width: 980px) 188px, 16vw" alt="Drit&#xeb; Guide home screen" width="540" height="1113" loading="lazy" decoding="async" /><figcaption><span>01</span><span data-i18n="appScreenHome">Home</span></figcaption></figure>
+                <figure class="app-screen reveal delay-1"><img src="./img/app-explore-540.webp" srcset="./img/app-explore-540.webp 540w, ./img/app-explore-1080.webp 1080w" sizes="(max-width: 720px) 67vw, (max-width: 980px) 188px, 16vw" alt="Explore destinations in the Drit&#xeb; Guide app" width="540" height="1100" loading="lazy" decoding="async" /><figcaption><span>02</span><span data-i18n="appScreenDiscover">Explore</span></figcaption></figure>
+                <figure class="app-screen reveal delay-2"><img src="./img/app-map-540.webp" srcset="./img/app-map-540.webp 540w, ./img/app-map-1080.webp 1080w" sizes="(max-width: 720px) 67vw, (max-width: 980px) 188px, 16vw" alt="Interactive map in the Drit&#xeb; Guide app" width="540" height="1105" loading="lazy" decoding="async" /><figcaption><span>03</span><span data-i18n="appScreenCategories">Map</span></figcaption></figure>
+                <figure class="app-screen reveal delay-2"><img src="./img/app-saved-540.webp" srcset="./img/app-saved-540.webp 540w, ./img/app-saved-1080.webp 1080w" sizes="(max-width: 720px) 67vw, (max-width: 980px) 188px, 16vw" alt="Saved places in the Drit&#xeb; Guide app" width="540" height="1104" loading="lazy" decoding="async" /><figcaption><span>04</span><span data-i18n="appScreenRestaurants">Saved</span></figcaption></figure>
+            </div>
+            <p class="app-screen-note" data-i18n="appScreenNote">Swipe to explore the app</p>
+        </section>
+
         <section class="section travel-guide-copy" aria-labelledby="travel-guide-title">
             <div class="section-heading">
-                <p class="eyebrow">Udhëzues për Shqipërinë</p>
-                <h2 id="travel-guide-title">Planifiko udhëtimin tënd me Dritë Guide.</h2>
+                <p class="eyebrow" data-i18n="travelGuideEyebrow">Udhëzues për Shqipërinë</p>
+                <h2 id="travel-guide-title" data-i18n="travelGuideTitle">Planifiko udhëtimin tënd me Dritë Guide.</h2>
             </div>
             <div class="section-body">
-                <p>Shqipëria ofron shumë më tepër se një pushim buzë detit. Në Tiranë mund të shijosh kafenetë, muzetë dhe jetën e gjallë të qytetit; në Berat dhe Gjirokastër, arkitekturën historike dhe rrugicat me kalldrëm; ndërsa në veri, peizazhet malore të Thethit dhe Shkodrës. Përgjatë bregdetit, nga Durrësi e Vlora deri në Himarë, Sarandë dhe Ksamil, gjen plazhe, kuzhinë vendase dhe fshatra që ia vlen të eksplorohen.</p>
-                <p>Dritë Guide është guida turistike e Shqipërisë që të ndihmon të zbulosh vende për të ngrënë, për të qëndruar dhe për të kaluar kohën. Eksploro restorante, kafene, hotele, bare, transport dhe përvoja lokale në një aplikacion të krijuar për udhëtarët. Gjej frymëzim për ndalesën e radhës, shfleto rekomandime të qarta dhe ruaj vendet që dëshiron të vizitosh.</p>
-                <p>Kur planifikon një udhëtim në Shqipëri, mendo për stinën, distancat dhe mënyrën si dëshiron të udhëtosh. Bregdeti është veçanërisht i frekuentuar në verë, ndërsa qytetet historike dhe shtigjet malore ofrojnë përvoja të ndryshme gjatë gjithë vitit. Kontrollo paraprakisht oraret dhe kushtet lokale, lër hapësirë për zbulime spontane dhe mbështet bizneset shqiptare që e bëjnë çdo vizitë më personale.</p>
-                <p>Aplikacioni Dritë Guide është aktualisht i disponueshëm për iPhone dhe iPad në App Store. Shkarko guidën për të eksploruar destinacione shqiptare dhe për të mbajtur vendet e tua të preferuara pranë. Versioni për Android vjen së shpejti. Përditësimet dhe informacionet e reja do të të ndihmojnë ta përjetosh Shqipërinë me më shumë siguri, nga qytetet dhe kultura deri te plazhet dhe mikpritja vendase.</p>
+                <p data-i18n="travelGuideOne">Shqipëria ofron shumë më tepër se një pushim buzë detit. Në Tiranë mund të shijosh kafenetë, muzetë dhe jetën e gjallë të qytetit; në Berat dhe Gjirokastër, arkitekturën historike dhe rrugicat me kalldrëm; ndërsa në veri, peizazhet malore të Thethit dhe Shkodrës. Përgjatë bregdetit, nga Durrësi e Vlora deri në Himarë, Sarandë dhe Ksamil, gjen plazhe, kuzhinë vendase dhe fshatra që ia vlen të eksplorohen.</p>
+                <p data-i18n="travelGuideTwo">Dritë Guide është guida turistike e Shqipërisë që të ndihmon të zbulosh vende për të ngrënë, për të qëndruar dhe për të kaluar kohën. Eksploro restorante, kafene, hotele, bare, transport dhe përvoja lokale në një aplikacion të krijuar për udhëtarët. Gjej frymëzim për ndalesën e radhës, shfleto rekomandime të qarta dhe ruaj vendet që dëshiron të vizitosh.</p>
+                <p data-i18n="travelGuideThree">Kur planifikon një udhëtim në Shqipëri, mendo për stinën, distancat dhe mënyrën si dëshiron të udhëtosh. Bregdeti është veçanërisht i frekuentuar në verë, ndërsa qytetet historike dhe shtigjet malore ofrojnë përvoja të ndryshme gjatë gjithë vitit. Kontrollo paraprakisht oraret dhe kushtet lokale, lër hapësirë për zbulime spontane dhe mbështet bizneset shqiptare që e bëjnë çdo vizitë më personale.</p>
+                <p data-i18n="travelGuideFour">Aplikacioni Dritë Guide është aktualisht i disponueshëm për iPhone dhe iPad në App Store. Shkarko guidën për të eksploruar destinacione shqiptare dhe për të mbajtur vendet e tua të preferuara pranë. Versioni për Android vjen së shpejti. Përditësimet dhe informacionet e reja do të të ndihmojnë ta përjetosh Shqipërinë me më shumë siguri, nga qytetet dhe kultura deri te plazhet dhe mikpritja vendase.</p>
             </div>
         </section>
 
@@ -276,15 +301,16 @@
         </section>
     </main>
 
-    <button class="back-to-top" type="button" data-back-to-top data-i18n-aria-label="backToTop" aria-label="Back to top">↑</button>
+    <button class="back-to-top" type="button" data-back-to-top data-i18n-aria-label="backToTop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg></button>
 
     <footer>
         <span data-i18n="footerBrand">© 2026 Dritë Guide</span>
         <span data-i18n="footerLine">Ndiq dritën tënde.</span>
     </footer>
     <script src="i18n.js?v=20261207" defer></script>
-    <script src="index.js?v=20261207" defer></script>
+    <script src="index.js?v=20261208b" defer></script>
     <script src="site.js?v=20261207" defer></script>
 </body>
 
 </html>
+
